@@ -104,8 +104,9 @@ It uses statements about training data provenance only as input to appraisal, at
 |-|-|
 |2026-12 (Paris)|Charter agreed and white paper outline proposed as working draft.|
 |2027-01 (Geneva)|First draft of Deliverable 1 and outlines of Deliverables 2 to 6.|
-|TBD (3rd FG-TIDA meeting)|Deliverable 1 agreed by the Working Group, first drafts of Deliverables 2 to 6.|
-|TBD (within the FG-TIDA lifetime)|Deliverables 1 to 6 submitted to the FG-TIDA plenary in time for SG17.|
+|TBD (3rd FG-TIDA meeting)|Deliverable 1 agreed by the Working Group, first drafts of Deliverables 2 to 5.|
+|TBD (4th FG-TIDA meeting)|Deliverables 1 to 5 submitted to the FG-TIDA plenary in time for SG17.|
+|TBD (final FG-TIDA meeting, as the FG-TIDA lifetime allows)|Deliverable 6 agreed by the Working Group and submitted to the FG-TIDA plenary.|
 
 ## 7\. Coordination, Dependencies and Liaisons
 
