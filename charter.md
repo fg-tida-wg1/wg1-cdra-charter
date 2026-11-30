@@ -15,10 +15,10 @@
 |Working group name and acronym|Continuous and Dynamic Remote Attestation for Agentic AI (CDRA), working title, presented as Remote Attestation for Agentic AI (RA-AAI)|
 |Basis|RA-AAI roadmap v1.0, presented at the FG-TIDA preparation meeting of 30 September 2026|
 |FG-TIDA theme(s) covered|Clauses 4.2 to 4.5 of the FG-TIDA Terms of Reference, with Annex A examples A.1.1, A.1.4, A.2.1, A.2.2, A.2.7 and A.2.8|
-|Chair(s) / co-chairs|TBD|
+|Chair(s) / co-chairs|Henk Birkholz (Fraunhofer SIT), Houda Labiod (Huawei)|
 |Editor(s) of the main deliverables|TBD|
-|Theme proposers|Henk Birkholz, Houda Labiod (Huawei)|
-|Mailing list|TBD|
+|Theme proposers|Henk Birkholz (Fraunhofer SIT), Houda Labiod (Huawei)|
+|Mailing list|fgtidawg1@lists.itu.int|
 |Repository and issue tracker|https://github.com/fg-tida-wg1/wg1-cdra-charter|
 |Working methods|Consensus as in the FG-TIDA Terms of Reference, co-chairs, empowered editors, bi-weekly calls, and workshops or webinars where useful|
 |Charter status and version|Draft 0.5|
