@@ -76,6 +76,7 @@ The Working Group describes what to measure, how to appraise and act, and when t
 * How: Secure technical governance of trust domains whose composition changes continuously, taking into account challenges such as intent deterioration.
 * When: Risk-keyed triggers for fresh Evidence and new appraisals, such as elapsed time, restarts, tool calls, delegation and changes to an agent's parts, and how long Attestation Results about a set of related agents stay valid.
 * When: Fresh Evidence at each stage of an agent's lifecycle, from first deployment through changes to its capabilities to retirement.
+* When: Intermittent connectivity, during which Verifiers, Relying Parties, or Attesters cannot obtain fresh Evidence, Attestation Results, or appraisal policies.
 
 ### Out of Scope / Non-Goals
 
