@@ -111,7 +111,7 @@ It uses statements about training data provenance only as input to appraisal, at
 |Group / Organization|Coordination or dependency|
 |-|-|
 |FG-TIDA WG0 (Use Cases and Terminology)|Use cases and terminology, including the terms of IETF RFC 9334 and those this charter introduces.|
-|FG-TIDA WG2 (Identity, Behaviour and Enforcement for AI Agents)|Enforcement, with Attestation Results from WG1 as one of the inputs to WG2.|
+|FG-TIDA WG2 (Identity, Behaviour and Enforcement for AI Agents)|Enforcement, with Attestation Results from WG1 as one of the inputs to WG2, design invariants of agents as claims in Evidence and Attestation Results, and the joint examination of whether a third party can check an enforcement decision.|
 |Other FG-TIDA Working Groups|Interfaces on authorization, action records and agent identity.|
 |ITU-T SG17 Q16/17 (AI security)|Agent runtime security, a likely recipient of Deliverables 2 and 3.|
 |ITU-T SG17 Q16/17, XSTR.aam (AI accountability manifest)|Operator-declared intent and scope of agents, complemented by Evidence about their actual state.|
