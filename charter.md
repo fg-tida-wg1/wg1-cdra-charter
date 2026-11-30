@@ -66,6 +66,7 @@ The Working Group describes what to measure, how to appraise and act, and when t
 * What: Evidence about an agent's parts and context, and about its behaviour where an Attesting Environment measures it, as these change at runtime.
 * What: Evidence about all agents, tools and models in one task, appraised as one composition.
 * What: Signed self-assertions such as manifests, build statements or operator logs, which Verifiers keep apart from Evidence and use at most as Endorsements or Reference Values.
+* What: Evidence about the location of an agent's platform, bound to Evidence about its integrity, and Attestation Results with claims about location, zone membership or jurisdiction and what each claim rests on.
 * How: Different remote attestation schemes, with existing continuous schemes augmented and dynamic schemes added, in an architecture of layered Attesters and Verifiers.
 * How: Appraisal of Evidence by Verifiers and of Attestation Results by Relying Parties in steps that can be tested one by one, with distinguishable failure classes and negative test cases.
 * How: Attestation Results with a trustworthiness tier per aspect of an agent, such as its configuration, executables or hardware, instead of a single pass or fail.
@@ -82,7 +83,8 @@ The Working Group describes what to measure, how to appraise and act, and when t
 
 The Working Group does not specify complete protocols, but describes architectures, interaction models and information models for messages.
 It does not define new languages, core protocols such as CoAP, protocol messages or document formats, including those for Evidence, Attestation Results and appraisal policies, but extends existing specifications only.
-It addresses governance only as technical governance of trust domains, not AI governance, liability or jurisdiction.
+It addresses governance only as technical governance of trust domains, not AI governance or liability.
+It does not define or maintain mappings from locations to legal jurisdictions, and does not decide which law applies.
 It does not decide on individual agent actions, on the validity of authorizations or on privileges, and states requirements on Attestation Results, which are one input to such decisions.
 It does not define agent identifiers, new hardware or training data provenance, and does not register, certify or benchmark agents or evaluate their security.
 It uses statements about training data provenance only as input to appraisal, at most as Endorsements.
